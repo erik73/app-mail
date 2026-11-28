@@ -35,7 +35,7 @@ RUN apk add --no-cache \
     dovecot-lmtpd=2.4.5-r0 \
     dovecot-mysql=2.4.5-r0 \
     dovecot-pigeonhole-plugin=2.4.5-r0 \
-    rspamd-client=4.0.1-r0 \
+    rspamd-client=4.0.1-r1 \
     && apk add --no-cache --virtual .build-dependencies \
         php84-phar=8.4.28-r0 \
         php84-tokenizer=8.4.28-r0 \
